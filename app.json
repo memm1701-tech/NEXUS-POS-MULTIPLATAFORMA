@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "NEXUS POS",
+    "slug": "nexus-pos-mobile",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icono_redondeado.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nexuspos.global",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Nexus POS necesita usar Face ID para iniciar sesión de forma rápida y segura.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.nexuspos.global",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icono_redondeado.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Nexus POS necesita usar Face ID para iniciar sesión de forma rápida y segura."
+        }
+      ],
+      "expo-image-picker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "bf845371-1537-40d6-9d16-99eef488127f"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/bf845371-1537-40d6-9d16-99eef488127f"
+    }
+  }
+}
